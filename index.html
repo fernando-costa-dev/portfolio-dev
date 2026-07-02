@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Fernando Filipe da Silva Costa, Desenvolvedor Fullstack com experiência em React, Next.js, Django e PostgreSQL."
+    />
+    <title>Fernando Costa | Desenvolvedor Fullstack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Asap:wght@600;700&family=Inconsolata:wght@400;500;700&family=Maven+Pro:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header" id="inicio">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="#inicio" aria-label="Início do portfólio">
+          <span>FC</span>
+        </a>
+
+        <div class="nav__links">
+          <a href="#projetos">Projetos</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <div class="profile-picture">
+            <img
+              src="https://github.com/fernando-costa-dev.png?size=240"
+              alt="Foto de perfil de Fernando Costa"
+            />
+          </div>
+
+          <p class="eyebrow">
+            Olá, meu nome é <strong>Fernando Filipe da Silva Costa</strong> e eu sou
+          </p>
+
+          <h1 id="hero-title">Desenvolvedor Fullstack</h1>
+
+          <p class="hero__text">
+            Crio aplicações web completas, modernas e responsivas, conectando
+            interfaces bem cuidadas a APIs robustas, escaláveis e organizadas.
+          </p>
+
+          <div class="tech-list" aria-label="Tecnologias principais">
+            <span class="tech tech--react">React</span>
+            <span class="tech tech--next">Next.js</span>
+            <span class="tech tech--python">Python</span>
+            <span class="tech tech--django">Django</span>
+            <span class="tech tech--drf">DRF</span>
+            <span class="tech tech--db">PostgreSQL</span>
+            <span class="tech tech--css">Tailwind CSS</span>
+            <span class="tech tech--ui">PrimeReact</span>
+          </div>
+
+          <div class="hero__actions" aria-label="Links de contato e perfis">
+            <a class="button button--primary" href="#projetos">Ver projetos</a>
+            <a
+              class="button"
+              href="https://github.com/fernando-costa-dev"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              class="button"
+              href="https://www.linkedin.com/in/fernando-costa23/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" aria-label="Resumo profissional">
+        <div class="section__header">
+          <p class="section__kicker">Sobre mim</p>
+          <h2>Código limpo, produto bem pensado e entrega consistente.</h2>
+        </div>
+
+        <div class="intro__grid">
+          <p>
+            Sou um desenvolvedor fullstack com experiência em desenvolvimento web,
+            atuando tanto no frontend quanto no backend. No frontend, trabalho com
+            Next.js, React, Material UI, PrimeReact, PrimeFlex e Tailwind CSS, com
+            foco em interfaces responsivas, modernas e com excelente experiência
+            para o usuário.
+          </p>
+          <p>
+            No backend, desenvolvo APIs robustas com Python, Django e Django REST
+            Framework, além de trabalhar com bancos relacionais como PostgreSQL.
+            Valorizo arquitetura, legibilidade, manutenibilidade e evolução
+            contínua em performance, usabilidade e qualidade de código.
+          </p>
+        </div>
+      </section>
+
+      <section class="section projects" id="projetos" aria-labelledby="projects-title">
+        <div class="section__header section__header--center">
+          <p class="section__kicker">Meu trabalho</p>
+          <h2 id="projects-title">Projetos em destaque</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://costs-nu.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Costs"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcosts-nu.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Costs"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Costs</h3>
+              <p>
+                Aplicação para gestão de projetos e orçamentos, com fluxo de
+                cadastro, edição e organização de custos por projeto.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://time-tracking-dashboard-six-eta.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Time Tracking Dashboard"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ftime-tracking-dashboard-six-eta.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Time Tracking Dashboard"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Time Tracking Dashboard</h3>
+              <p>
+                Dashboard responsivo para acompanhamento de tempo por atividade,
+                com cards analíticos e visualização clara de períodos.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://dev-finance-ten.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Dev Finance"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fdev-finance-ten.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Dev Finance"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Dev Finance</h3>
+              <p>
+                Controle financeiro com registro de entradas, saidas e saldo,
+                pensado para leitura rápida dos dados principais.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://clone-netflix-three-iota.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Clone Netflix"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fclone-netflix-three-iota.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Clone Netflix"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Clone Netflix</h3>
+              <p>
+                Interface inspirada em plataforma de streaming, com composição
+                visual, catálogo e foco em experiência de navegação.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://coffee-mu.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Coffee"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcoffee-mu.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Coffee"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Coffee</h3>
+              <p>
+                Experiência de vitrine para cafeteria, com apresentação de
+                produtos, composição comercial e layout responsivo.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://buscador-de-cep-weld.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Buscador de CEP"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fbuscador-de-cep-weld.vercel.app%2F?w=960"
+                alt="Captura de tela do projeto Buscador de CEP"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Buscador de CEP</h3>
+              <p>
+                Ferramenta para consulta de endereço por CEP, integrando consumo
+                de API, tratamento de resposta e feedback para o usuário.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-card__image"
+              href="https://character-list-rick-and-morty.vercel.app/?page=1"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir projeto Character List"
+            >
+              <img
+                src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcharacter-list-rick-and-morty.vercel.app%2F%3Fpage%3D1?w=960"
+                alt="Captura de tela do projeto Character List Rick and Morty"
+              />
+            </a>
+            <div class="project-card__body">
+              <h3>Character List</h3>
+              <p>
+                Listagem paginada de personagens com integração de API pública,
+                estados de navegação e organização de informações.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline" id="experiencia" aria-labelledby="experience-title">
+        <div class="section__header">
+          <p class="section__kicker">Trajetoria</p>
+          <h2 id="experience-title">Experiência e formação</h2>
+        </div>
+
+        <div class="timeline__grid">
+          <article class="timeline-item">
+            <span>2023 - no momento</span>
+            <h3>Grupo Bringel</h3>
+            <p class="timeline-item__role">Desenvolvedor Fullstack</p>
+            <p>
+              Atuo em projeto com React, PrimeReact, Zod, React Hook Form,
+              Axios, Moment, PrimeFlex, Zustand, Chart.js, react-pdf e React
+              Testing Library. Também contribuo com review de código, clean code,
+              trabalho em equipe e planejamento de features.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span>2021 - 2022</span>
+            <h3>RJ Tecnologia</h3>
+            <p class="timeline-item__role">Desenvolvedor Frontend</p>
+            <p>
+              Desenvolvimento de sistemas solicitados pela empresa utilizando
+              React, PHP, HTML, CSS, jQuery e Bootstrap.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span>2019 - 2023</span>
+            <h3>Universidade Paulista - UNIP</h3>
+            <p class="timeline-item__role">Ciência da Computação</p>
+            <p>
+              Formação em ciência da computação, consolidando base em lógica,
+              estruturas de dados, engenharia de software e desenvolvimento web.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contato" aria-labelledby="contact-title">
+        <div class="section__header section__header--center">
+          <p class="section__kicker">Contato</p>
+          <h2 id="contact-title">Vamos conversar?</h2>
+        </div>
+
+        <div class="contact__links">
+          <a href="mailto:fernandofsilvacosta@gmail.com">
+            <span>E-mail</span>
+            fernandofsilvacosta@gmail.com
+          </a>
+          <a href="tel:+5592991651238">
+            <span>Telefone</span>
+            (92) 99165-1238
+          </a>
+          <a
+            href="https://github.com/fernando-costa-dev"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>GitHub</span>
+            github.com/fernando-costa-dev
+          </a>
+          <a
+            href="https://www.linkedin.com/in/fernando-costa23/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>LinkedIn</span>
+            linkedin.com/in/fernando-costa23
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
